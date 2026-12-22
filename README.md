@@ -4,6 +4,27 @@
 
 I am currently pursuing a master's degree in Computer Engineering at Ajou University, South Korea, as a Global Korea Scholarship (GKS) recipient. My current research focuses on AI/ML, deep reinforcement learning and intelligent cloud-native systems. Before transitioning into AI research, I gained over two years of professional experience in software quality assurance. I bring a software reliability and testing mindset to the development and evaluation of intelligent systems.
 
+## Research interests
+
+- Deep reinforcement learning for adaptive decision-making
+- AI/ML for cloud-native systems and microservices
+- Time-series performance prediction and model evaluation
+- Intelligent traffic management and service reliability
+
+## Technology stack
+
+**AI/ML**
+
+![Python](https://img.shields.io/badge/Python-24527A?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-24527A?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-24527A?style=flat-square) ![DQN](https://img.shields.io/badge/DQN-24527A?style=flat-square) ![Deep Reinforcement Learning](https://img.shields.io/badge/Deep%20Reinforcement%20Learning-24527A?style=flat-square)
+
+**Cloud & observability**
+
+![Kubernetes](https://img.shields.io/badge/Kubernetes-24527A?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-24527A?style=flat-square) ![Istio](https://img.shields.io/badge/Istio-24527A?style=flat-square) ![Linkerd](https://img.shields.io/badge/Linkerd-24527A?style=flat-square) ![Prometheus](https://img.shields.io/badge/Prometheus-24527A?style=flat-square) ![Grafana](https://img.shields.io/badge/Grafana-24527A?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-24527A?style=flat-square)
+
+**Software testing**
+
+![Cypress](https://img.shields.io/badge/Cypress-24527A?style=flat-square) ![Selenium](https://img.shields.io/badge/Selenium-24527A?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-24527A?style=flat-square)
+
 ## Previous professional experience
 
 **Qavi Technologies — Software QA Engineer**
@@ -48,7 +69,17 @@ I am currently pursuing a master's degree in Computer Engineering at Ajou Univer
 
 ## Portfolio roadmap
 
-Public demonstration projects in Cypress, Selenium, Postman and Kubernetes are planned. Employer code and confidential project data will not be shared.
+| Planned public project | Focus |
+| --- | --- |
+| AI Traffic Management | Reinforcement learning for service mesh policies |
+| Istio Linkerd Benchmark | Reproducible performance evaluation |
+| Morpheus Deep Learning | Model replication and enhancement |
+| KAN Reinforcement Learning | Ongoing research exploration |
+| Kubernetes Microservices | Deployment and observability |
+| AI Chatbot Evaluation | Quality assurance for AI systems |
+| Test Automation | Cypress, Selenium and Postman demonstrations |
+
+These public portfolio repositories are planned, not yet released. Employer code, confidential data and unpublished lab materials will not be shared without authorization.
 
 ## Career interests
 
