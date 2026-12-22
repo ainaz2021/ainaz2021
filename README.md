@@ -2,7 +2,7 @@
 
 **AI/ML Researcher | Cloud-native Systems | Former Software QA Engineer**
 
-I am currently pursuing a master's degree in Computer Engineering at Ajou University, South Korea, as a Global Korea Scholarship (GKS) recipient. My current research focuses on AI/ML, deep reinforcement learning and intelligent cloud-native systems. Before transitioning into AI research, I gained over two years of professional experience in software quality assurance. I bring a software reliability and testing mindset to the development and evaluation of intelligent systems.
+I am currently pursuing a master's degree in Computer Engineering at Ajou University, South Korea, as a Global Korea Scholarship (GKS) recipient. My current research focuses on AI/ML, deep reinforcement learning and intelligent cloud-native systems. Before transitioning into AI research, I gained over three years of professional experience in software quality assurance. I bring a software reliability and testing mindset to the development and evaluation of intelligent systems.
 
 ## Research interests
 
@@ -27,16 +27,27 @@ I am currently pursuing a master's degree in Computer Engineering at Ajou Univer
 
 ## Previous professional experience
 
-**Qavi Technologies — Software QA Engineer**
+**Qavi Technologies — Software QA Engineer (Feb 2022 – Sep 2025)**
 
 - Contributed to quality assurance for Hype (US project), Asana, Meteor and several smaller projects.
 - Received the Hotshot Award (Q4 2022).
+
+**Risk Associates — Software Engineer / Test Analyst (Oct 2021 – Jan 2022)**
+
+- Performed functional and negative testing, documented defects and collaborated with developers.
+
+## Certifications
+
+- Certified Tester Foundation Level (CTFL)
+- Scrum Master Certified (SMC)
+- Enterprise Design Thinking Co-Creator and Practitioner
+- Fundamentals of Agile Project Management
 
 ## Technical skills
 
 | Area | Technologies and skills |
 | --- | --- |
-| Software QA | Manual testing, functional testing, test cases, defect reporting |
+| Software QA | Manual testing, functional testing, test cases, defect reporting, Jira, Agile |
 | Test automation | Cypress, Selenium with Python |
 | API testing | Postman |
 | Cloud-native systems | Kubernetes, Docker, Istio, Linkerd |
