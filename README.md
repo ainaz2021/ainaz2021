@@ -92,3 +92,5 @@ AI/ML engineering, applied AI research, cloud-native engineering, and software Q
 Based in South Korea | Open to international and remote opportunities.
 
 **Contact:** [Email](mailto:ainazibrahim8@gmail.com)
+
+**LinkedIn:** [Ainaz Ibrahim](https://www.linkedin.com/in/ainaz-ibrahim-b72b7315a/)
