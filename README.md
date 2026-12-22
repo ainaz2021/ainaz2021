@@ -66,7 +66,7 @@ I am currently pursuing a master's degree in Computer Engineering at Ajou Univer
    Ainaz Ibrahim, Gurbanova Nigar, Byeong-hee Roh. KICS conference, Jeju, South Korea (2025).
 
 2. **DQN-Based Adaptive Selection of Predefined Traffic-Policies in Istio Service Meshes**  
-   Ainaz Ibrahim, Jehad Ali, Junghyun Lim, Byeong-hee Roh, Myungchul Yoon. The Journal of KINGComputing (October 2026).
+   Ainaz Ibrahim, Jehad Ali, Junghyun Lim, Byeong-hee Roh, Myungchul Yoon. Submitted to the Journal of KINGComputing (October 2026).
 
 ### Research in progress
 
