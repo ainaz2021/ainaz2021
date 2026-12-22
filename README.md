@@ -96,3 +96,5 @@ Based in South Korea | Open to international and remote opportunities.
 **LinkedIn:** [Ainaz Ibrahim](https://www.linkedin.com/in/ainaz-ibrahim-b72b7315a/)
 
 **Google Scholar:** [Research publications](https://scholar.google.com/citations?view_op=list_works&hl=en&user=p2ddjLQAAAAJ)
+
+**ORCID:** [0009-0004-9380-889X](https://orcid.org/0009-0004-9380-889X)
