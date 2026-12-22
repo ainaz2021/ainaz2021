@@ -94,3 +94,5 @@ Based in South Korea | Open to international and remote opportunities.
 **Contact:** [Email](mailto:ainazibrahim8@gmail.com)
 
 **LinkedIn:** [Ainaz Ibrahim](https://www.linkedin.com/in/ainaz-ibrahim-b72b7315a/)
+
+**Google Scholar:** [Research publications](https://scholar.google.com/citations?view_op=list_works&hl=en&user=p2ddjLQAAAAJ)
