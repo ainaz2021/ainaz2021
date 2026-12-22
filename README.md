@@ -1,10 +1,10 @@
 # Hi, I'm Ainaz Ibrahim 👋
 
-**Software QA Engineer | Automation Testing | Cloud-native Systems & AI Research**
+**AI/ML Researcher | Cloud-native Systems | Former Software QA Engineer**
 
-I'm a software quality assurance engineer with over two years of professional experience and a master's student in Computer Engineering at Ajou University, South Korea, supported by the Global Korea Scholarship (GKS).
+I am currently pursuing a master's degree in Computer Engineering at Ajou University, South Korea, as a Global Korea Scholarship (GKS) recipient. My current research focuses on AI/ML, deep reinforcement learning and intelligent cloud-native systems. Before transitioning into AI research, I gained over two years of professional experience in software quality assurance. I bring a software reliability and testing mindset to the development and evaluation of intelligent systems.
 
-## Professional experience
+## Previous professional experience
 
 **Qavi Technologies — Software QA Engineer**
 
@@ -40,7 +40,7 @@ Public demonstration projects in Cypress, Selenium, Postman and Kubernetes are p
 
 ## Career interests
 
-Software QA, test automation, cloud engineering, DevOps and applied AI.
+AI/ML engineering, applied AI research, cloud-native engineering, and software QA/test automation.
 
 Based in South Korea | Open to international and remote opportunities.
 
