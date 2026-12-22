@@ -78,6 +78,10 @@ I am currently pursuing a master's degree in Computer Engineering at Ajou Univer
 - Global Korea Scholarship recipient.
 - BS Software Engineering, Hamdard University — second position and merit scholarship.
 
+## Curriculum vitae
+
+[Download my professional CV (PDF)](https://ainaz2021.github.io/Ainaz_Ibrahim_Updated_CV.pdf)
+
 ## Portfolio website
 
 [Visit my professional portfolio](https://ainaz2021.github.io/)
