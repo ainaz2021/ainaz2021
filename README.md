@@ -67,19 +67,23 @@ I am currently pursuing a master's degree in Computer Engineering at Ajou Univer
 - Global Korea Scholarship recipient.
 - BS Software Engineering, Hamdard University — second position and merit scholarship.
 
+## Portfolio website
+
+[Visit my professional portfolio](https://ainaz2021.github.io/)
+
 ## Portfolio roadmap
 
 | Planned public project | Focus |
 | --- | --- |
-| AI Traffic Management | Reinforcement learning for service mesh policies |
-| Istio Linkerd Benchmark | Reproducible performance evaluation |
-| Morpheus Deep Learning | Model replication and enhancement |
+| [AI Traffic Management](https://github.com/ainaz2021/AI-Traffic-Management) | Reinforcement learning for service mesh policies |
+| [Istio Linkerd Benchmark](https://github.com/ainaz2021/Istio-Linkerd-Benchmark) | Reproducible performance evaluation |
+| [Morpheus Deep Learning](https://github.com/ainaz2021/Morpheus-Deep-Learning) | Model replication and enhancement |
 | KAN Reinforcement Learning | Ongoing research exploration |
-| Kubernetes Microservices | Deployment and observability |
-| AI Chatbot Evaluation | Quality assurance for AI systems |
-| Test Automation | Cypress, Selenium and Postman demonstrations |
+| [Kubernetes Microservices](https://github.com/ainaz2021/Kubernetes-Microservices) | Deployment and observability |
+| [AI Chatbot Evaluation](https://github.com/ainaz2021/AI-Chatbot-Evaluation) | Quality assurance for AI systems |
+| [Test Automation](https://github.com/ainaz2021/Software-Test-Automation) | Cypress, Selenium and Postman demonstrations |
 
-These public portfolio repositories are planned, not yet released. Employer code, confidential data and unpublished lab materials will not be shared without authorization.
+The linked repositories have been created; their technical content is under development. Employer code, confidential data and unpublished lab materials will not be shared without authorization.
 
 ## Career interests
 
