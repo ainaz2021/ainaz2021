@@ -28,6 +28,18 @@ I am currently pursuing a master's degree in Computer Engineering at Ajou Univer
 - **Adaptive traffic management:** Investigating DQN-based traffic control for Kubernetes microservices.
 - **Ongoing research:** Exploring Kolmogorov–Arnold Networks (KAN) for reinforcement learning and cross-application adaptation.
 
+## Research publications
+
+1. **Toward Intelligent Service Mesh Optimization: A Latency Analysis of Istio and Linkerd in Cloud-Native Systems**  
+   Ainaz Ibrahim, Gurbanova Nigar, Byeong-hee Roh. KICS conference, Jeju, South Korea (2025).
+
+2. **DQN-Based Adaptive Selection of Predefined Traffic-Policies in Istio Service Meshes**  
+   Ainaz Ibrahim, Jehad Ali, Junghyun Lim, Byeong-hee Roh, Myungchul Yoon. The Journal of KINGComputing (October 2026).
+
+### Research in progress
+
+- International journal extension exploring KAN-based reinforcement learning for adaptive traffic management in cloud-native microservices.
+
 ## Education and achievements
 
 - MS Computer Engineering, Ajou University — GPA 4.3/4.5; expected graduation August 2027.
